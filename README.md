@@ -389,3 +389,144 @@ Below is a sample JSON configuration for the project:
     "isActive": true
   }
 ]
+```
+# Azure Cosmos DB 
+
+A concise, developer-friendly guide to understanding and using **Azure Cosmos DB**, Microsoft’s globally distributed, multi-model NoSQL database.
+
+---
+
+##  What is Azure Cosmos DB?
+
+Azure Cosmos DB is a **fully managed, globally distributed NoSQL database** designed for extremely low latency, high availability, and elastic scalability.  
+It supports multiple APIs:
+
+- SQL (Core)
+- MongoDB
+- Cassandra
+- Table
+- Gremlin (Graph)
+
+---
+
+##  Key Features
+
+- **Global Distribution** — Replicate data across any Azure region.  
+- **Elastic Scalability** — Scale storage & throughput (RU/s) independently.  
+- **Multi-Model Support** — Document, key-value, graph, and column-family.  
+- **Guaranteed SLAs** — 99.999% availability, <10 ms read/write latency.  
+- **Automatic Indexing** — No index management required.  
+- **Multi-Region Writes** — Active-active architecture.
+
+---
+
+## Data Model Overview
+
+Cosmos DB organizes data using:
+
+| Level        | Description                           |
+|--------------|---------------------------------------|
+| **Database** | A logical grouping of containers      |
+| **Container**| A scalable collection of JSON items   |
+| **Item**     | A single JSON document (entity)       |
+
+- Fully schema-less  
+- All properties are auto-indexed  
+
+---
+
+## Throughput (RU/s)
+
+Cosmos DB uses **Request Units (RU/s)** as the cost unit.
+
+- Simple read ≈ **1 RU**
+- Complex queries consume more RU
+
+Provisioning modes:
+
+- **Manual RU/s**
+- **Autoscale RU/s** (auto adjusts between min–max)
+
+---
+
+##  Partitioning
+
+Partitioning allows Cosmos DB to scale horizontally.
+
+### ✔ How to choose a good partition key?
+
+- High cardinality  
+- Even distribution  
+- Matches your read/write patterns  
+
+**Examples:** `userId`, `orderId`, `city`, `category`
+
+---
+
+##  Consistency Levels
+
+Cosmos DB offers 5 tunable consistency models:
+
+1. **Strong**  
+2. **Bounded Staleness**  
+3. **Session** *(default)*  
+4. **Consistent Prefix**  
+5. **Eventual**
+
+Higher consistency = higher RU usage.
+
+---
+
+## Global Replication
+
+Features:
+
+- Add/remove regions anytime  
+- Multi-region reads  
+- Optional **multi-region writes**  
+- Auto failover  
+- Low-latency global access  
+
+---
+
+##  Pricing Breakdown
+
+You pay for:
+
+- **RU/s (provisioned or autoscale)**
+- **Storage**
+- Backup retention  
+- Multi-region replication  
+- Optional analytics store  
+
+Use Azure pricing calculator for accurate estimates.
+
+---
+
+##  SDK Support
+
+Cosmos DB has official SDKs for:
+
+- **.NET**
+- **Java**
+- **Node.js**
+- **Python**
+- **Go**
+- **REST API**
+
+---
+
+## Quickstart Example (C# .NET)
+
+```csharp
+using Microsoft.Azure.Cosmos;
+
+var client = new CosmosClient("<connection-string>");
+var db = await client.CreateDatabaseIfNotExistsAsync("DemoDb");
+var container = await db.Database.CreateContainerIfNotExistsAsync("Items", "/category");
+
+await container.Container.CreateItemAsync(new {
+    id = "1",
+    category = "Books",
+    name = "Azure Cosmos DB Guide"
+});
