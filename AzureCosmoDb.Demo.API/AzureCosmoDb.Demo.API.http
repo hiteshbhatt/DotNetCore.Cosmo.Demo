@@ -1,0 +1,6 @@
+@AzureCosmoDb.Demo.API_HostAddress = http://localhost:5203
+
+GET {{AzureCosmoDb.Demo.API_HostAddress}}/venues/
+Accept: application/json
+
+###

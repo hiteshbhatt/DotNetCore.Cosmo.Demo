@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|d:\\scholarhat\\azure\\azurecosmodb.demo.api\\repository\\implementation\\venuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|solutionrelative:repository\\implementation\\venuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|d:\\scholarhat\\azure\\azurecosmodb.demo.api\\controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|solutionrelative:controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|d:\\scholarhat\\azure\\azurecosmodb.demo.api\\repository\\interfaces\\ivenuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|solutionrelative:repository\\interfaces\\ivenuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|d:\\scholarhat\\azure\\azurecosmodb.demo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|d:\\scholarhat\\azure\\azurecosmodb.demo.api\\azurecosmodb.demo.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|solutionrelative:azurecosmodb.demo.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hitesh bhatt\\.nuget\\packages\\microsoft.azure.cosmos\\3.55.0\\buildTransitive\\netstandard2.0\\Microsoft.Azure.Cosmos.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|d:\\scholarhat\\azure\\azurecosmodb.demo.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|d:\\scholarhat\\azure\\azurecosmodb.demo.api\\models\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|solutionrelative:models\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|d:\\scholarhat\\azure\\azurecosmodb.demo.api\\azurecosmodb.demo.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|solutionrelative:azurecosmodb.demo.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|d:\\scholarhat\\azure\\azurecosmodb.demo.api\\models\\vendor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35831375-191B-495F-A434-02784A116C80}|AzureCosmoDb.Demo.API.csproj|solutionrelative:models\\vendor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwCAAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:00:10.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VenueRepository.cs",
+              "DocumentMoniker": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Repository\\Implementation\\VenueRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Implementation\\VenueRepository.cs",
+              "ToolTip": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Repository\\Implementation\\VenueRepository.cs",
+              "RelativeToolTip": "Repository\\Implementation\\VenueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:55:07.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T09:51:59.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VenuesController.cs",
+              "DocumentMoniker": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Controllers\\VenuesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VenuesController.cs",
+              "ToolTip": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Controllers\\VenuesController.cs",
+              "RelativeToolTip": "Controllers\\VenuesController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwEcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:15:57.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IVenueRepository.cs",
+              "DocumentMoniker": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Repository\\Interfaces\\IVenueRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interfaces\\IVenueRepository.cs",
+              "ToolTip": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Repository\\Interfaces\\IVenueRepository.cs",
+              "RelativeToolTip": "Repository\\Interfaces\\IVenueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:41:14.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AzureCosmoDb.Demo.API.http",
+              "DocumentMoniker": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\AzureCosmoDb.Demo.API.http",
+              "RelativeDocumentMoniker": "AzureCosmoDb.Demo.API.http",
+              "ToolTip": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\AzureCosmoDb.Demo.API.http",
+              "RelativeToolTip": "AzureCosmoDb.Demo.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-24T10:28:01.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Microsoft.Azure.Cosmos.targets",
+              "DocumentMoniker": "C:\\Users\\hitesh bhatt\\.nuget\\packages\\microsoft.azure.cosmos\\3.55.0\\buildTransitive\\netstandard2.0\\Microsoft.Azure.Cosmos.targets",
+              "ToolTip": "C:\\Users\\hitesh bhatt\\.nuget\\packages\\microsoft.azure.cosmos\\3.55.0\\buildTransitive\\netstandard2.0\\Microsoft.Azure.Cosmos.targets",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAiwEgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-24T10:24:26.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AzureCosmoDb.Demo.API",
+              "DocumentMoniker": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\AzureCosmoDb.Demo.API.csproj",
+              "RelativeDocumentMoniker": "AzureCosmoDb.Demo.API.csproj",
+              "ToolTip": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\AzureCosmoDb.Demo.API.csproj",
+              "RelativeToolTip": "AzureCosmoDb.Demo.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-24T09:40:13.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Vendor.cs",
+              "DocumentMoniker": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Models\\Vendor.cs",
+              "RelativeDocumentMoniker": "Models\\Vendor.cs",
+              "ToolTip": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Models\\Vendor.cs",
+              "RelativeToolTip": "Models\\Vendor.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wBMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:36:21.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Venue.cs",
+              "DocumentMoniker": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Models\\Venue.cs",
+              "RelativeDocumentMoniker": "Models\\Venue.cs",
+              "ToolTip": "D:\\scholarhat\\Azure\\AzureCosmoDb.Demo.API\\Models\\Venue.cs",
+              "RelativeToolTip": "Models\\Venue.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:33:37.805Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
